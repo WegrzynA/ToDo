@@ -1,0 +1,117 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1f1f1f;
+  color: #f0f0f0;
+}
+
+.container {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+.task-form {
+  flex: 1;
+  background-color: #2b2b2b;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select,
+.task-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.task-form button {
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.task-form button:hover {
+  background-color: #357ab8;
+}
+
+.task-columns {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-column {
+  padding: 15px;
+  border-radius: 15px;
+  min-height: 150px;
+}
+
+.task-column h3 {
+  margin-top: 0;
+}
+
+.task-list {
+  margin-top: 10px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  background-color: #333;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  justify-content: space-between;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: grey;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.status-dot.done {
+  background-color: #4caf50;
+}
+
+.delete-btn {
+  background-color: #9bb9c2;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: Arial;
+
+}
+
+.praca {
+  background-color: #34495e;
+}
+
+.dom {
+  background-color: #5d6d7e;
+}
+
+.studia {
+  background-color: #85929e;
+}
